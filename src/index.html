@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LENNY — lennylab.co</title>
+  <link rel="stylesheet" href="../dist/output.css" />
+</head>
+<body class="bg-white text-zinc-900">
+  <div id="loadingScreen" class="loading-screen" aria-live="polite" aria-label="Cargando sitio">
+    <div class="loader-wrap">
+      <p class="loader-brand">LENNYLAB<span class="align-top text-sm">®</span></p>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-copy">Loading experience</p>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <div class="parallax-bg" aria-hidden="true">
+      <div class="parallax-layer parallax-layer-one" data-speed="0.16"></div>
+      <div class="parallax-layer parallax-layer-two" data-speed="0.1"></div>
+      <div class="parallax-layer parallax-layer-three" data-speed="0.22"></div>
+    </div>
+
+    <div class="mx-auto w-full max-w-[1400px] min-[1200px]:min-w-[1200px] px-4 sm:px-6 lg:px-10 py-6 lg:py-10">
+    <header class="mb-10 lg:mb-14 hero-top" id="top">
+      <div class="hero-topbar">
+        <a href="#top" class="hero-mini-brand" aria-label="Inicio">l</a>
+        <button class="menu-trigger" aria-label="Abrir menú">
+          <span class="menu-line menu-line-h"></span>
+          <span class="menu-line menu-line-v"></span>
+        </button>
+      </div>
+
+      <div class="hero-brand-wrap">
+        <h1 class="hero-main-brand">Lennylab<span class="align-top text-[0.22em]">®</span></h1>
+        <p class="hero-main-claim">Graphic &amp; web designer, photographer, and a little artist in every detail.</p>
+      </div>
+
+      <div class="hero-side-note">( HATL NY )</div>
+      <div class="hero-locale">BE <span>/</span> DR <span>/</span> X</div>
+    </header>
+
+    <section class="mb-12 lg:mb-16 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10">
+      <div class="lg:col-span-8">
+        <div class="hero-slider-wrap mb-4">
+          <div class="hero-slider" id="heroSlider">
+            <article class="hero-slide bg-gradient-to-br from-pink-100 to-blue-100"></article>
+            <article class="hero-slide bg-gradient-to-br from-orange-100 to-yellow-100"></article>
+            <article class="hero-slide bg-zinc-700"></article>
+            <article class="hero-slide bg-gradient-to-br from-cyan-100 to-indigo-100"></article>
+            <article class="hero-slide bg-gradient-to-br from-rose-100 to-fuchsia-100"></article>
+          </div>
+        </div>
+        <div class="flex items-center justify-between mb-6">
+          <div class="hero-dots" id="heroDots">
+            <button class="hero-dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="hero-dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="hero-dot" data-index="2" aria-label="Slide 3"></button>
+            <button class="hero-dot" data-index="3" aria-label="Slide 4"></button>
+            <button class="hero-dot" data-index="4" aria-label="Slide 5"></button>
+          </div>
+          <div class="flex gap-2 text-zinc-500">
+            <button class="slider-arrow" id="prevSlide" aria-label="Slide anterior">←</button>
+            <button class="slider-arrow" id="nextSlide" aria-label="Siguiente slide">→</button>
+          </div>
+        </div>
+      </div>
+      <aside class="lg:col-span-4 flex items-end">
+        <p class="text-[16px] lg:text-[18px] leading-7 text-zinc-700 max-w-[32ch]">
+          LENNY — artista y laboratorio creativo en lennylab.co, creando piezas visuales audaces que se salen de lo ordinario.
+        </p>
+      </aside>
+    </section>
+
+    <section class="mb-12 lg:mb-16" id="projects">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-lg sm:text-xl font-medium">Latest projects</h2>
+        <a href="#contact" class="text-sm underline">View all</a>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 lg:gap-4">
+        <a href="#contact" class="project-card bg-zinc-100"><span>Doing Things</span></a>
+        <a href="#contact" class="project-card bg-zinc-200"></a>
+        <a href="#contact" class="project-card bg-zinc-300"></a>
+        <a href="#contact" class="project-card bg-zinc-100"></a>
+        <a href="#contact" class="project-card bg-zinc-900"></a>
+        <a href="#contact" class="project-card bg-gradient-to-br from-orange-200 to-pink-200"></a>
+        <a href="#contact" class="project-card bg-gradient-to-br from-cyan-100 to-blue-200"></a>
+        <a href="#contact" class="project-card bg-gradient-to-br from-lime-100 to-emerald-200"></a>
+      </div>
+    </section>
+
+    <section class="mb-12 lg:mb-16 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10" id="services">
+      <div class="lg:col-span-8">
+        <h2 class="text-lg sm:text-xl font-medium mb-4">Services</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 lg:gap-4">
+          <a href="#contact" class="service-card bg-violet-100"><p>↗</p><span>Brand strategy</span></a>
+          <a href="#contact" class="service-card bg-lime-100"><p>✦</p><span>Creative direction</span></a>
+          <a href="#contact" class="service-card bg-rose-100"><p>◌</p><span>Digital products</span></a>
+        </div>
+      </div>
+      <div class="lg:col-span-4 flex items-end">
+        <p class="text-[14px] lg:text-[16px] leading-7 text-zinc-700" id="about">
+          LENNY LAB es un estudio creativo que da forma a ideas valientes y proyectos con identidad propia.
+        </p>
+      </div>
+    </section>
+
+    <section class="mb-12 lg:mb-16 stats-wrap">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+        <div><p class="stats-num">3m</p><p class="stats-label">followers</p></div>
+        <div><p class="stats-num">28</p><p class="stats-label">awards</p></div>
+        <div><p class="stats-num">56</p><p class="stats-label">projects</p></div>
+        <div><p class="stats-num">97%</p><p class="stats-label">satisfaction</p></div>
+      </div>
+    </section>
+
+    <section class="mb-10" id="contact">
+      <h2 class="text-center text-xl lg:text-2xl font-semibold mb-6">Trusted by brands who aren't afraid to stand out</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 mb-6">
+        <article class="testimonial-card">
+          <div class="w-20 h-20 rounded-2xl bg-zinc-200 shrink-0"></div>
+          <p>Trabajar con LENNY fue un cambio creativo total para nuestro equipo.</p>
+        </article>
+        <article class="testimonial-card">
+          <div class="w-20 h-20 rounded-2xl bg-zinc-300 shrink-0"></div>
+          <p>Design, strategy, and execution with taste and precision.</p>
+        </article>
+      </div>
+      <div class="flex justify-center">
+        <a href="mailto:hello@lennylab.co" class="w-full sm:w-auto min-w-56 inline-flex justify-center rounded-xl bg-zinc-900 text-white py-3 px-8">Contactar</a>
+      </div>
+    </section>
+    </div>
+  </div>
+
+  <script>
+    const loadingScreen = document.getElementById('loadingScreen');
+    const parallaxLayers = Array.from(document.querySelectorAll('.parallax-layer'));
+
+    function hideLoader() {
+      if (!loadingScreen) return;
+      loadingScreen.classList.add('is-hidden');
+      setTimeout(() => loadingScreen.remove(), 900);
+    }
+
+    window.addEventListener('load', () => {
+      setTimeout(hideLoader, 900);
+    });
+
+    let ticking = false;
+    function updateParallax() {
+      const y = window.scrollY || window.pageYOffset || 0;
+      parallaxLayers.forEach((layer) => {
+        const speed = Number(layer.dataset.speed || 0.12);
+        layer.style.transform = `translate3d(0, ${y * speed}px, 0)`;
+      });
+      ticking = false;
+    }
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateParallax);
+        ticking = true;
+      }
+    }, { passive: true });
+
+    updateParallax();
+
+    const slider = document.getElementById('heroSlider');
+    const dots = Array.from(document.querySelectorAll('#heroDots .hero-dot'));
+    const prevBtn = document.getElementById('prevSlide');
+    const nextBtn = document.getElementById('nextSlide');
+
+    const realSlides = Array.from(slider.children);
+    const realSlidesCount = realSlides.length;
+    const clonesEachSide = realSlidesCount;
+
+    if (realSlidesCount) {
+      const headClones = realSlides.map((el) => {
+        const c = el.cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        return c;
+      });
+      const tailClones = realSlides.map((el) => {
+        const c = el.cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        return c;
+      });
+
+      headClones.forEach((c) => slider.appendChild(c));
+      const allAfterHead = Array.from(slider.children);
+      for (let i = headClones.length - 1; i >= 0; i -= 1) {
+        slider.insertBefore(tailClones[i], allAfterHead[0]);
+      }
+    }
+
+    const slides = Array.from(slider.children);
+
+    let currentRealIndex = 0;
+    let currentTrackIndex = clonesEachSide;
+    let autoSlideTimer = null;
+    let autoResumeTimer = null;
+
+    function getGapPx() {
+      const styles = window.getComputedStyle(slider);
+      return parseFloat(styles.columnGap || styles.gap || '0');
+    }
+
+    function slideWidth() {
+      if (!slides.length) return 0;
+      return slides[0].getBoundingClientRect().width + getGapPx();
+    }
+
+    function updateDots(index) {
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === index);
+      });
+    }
+
+    function normalizeRealIndex(index) {
+      return ((index % realSlidesCount) + realSlidesCount) % realSlidesCount;
+    }
+
+    function jumpTrackIndexIfNeeded() {
+      if (!realSlidesCount) return;
+      const minTrack = clonesEachSide;
+      const maxTrack = clonesEachSide + realSlidesCount - 1;
+
+      let jumped = false;
+      if (currentTrackIndex < minTrack) {
+        currentTrackIndex += realSlidesCount;
+        jumped = true;
+      } else if (currentTrackIndex > maxTrack) {
+        currentTrackIndex -= realSlidesCount;
+        jumped = true;
+      }
+
+      if (!jumped) return;
+
+      const prevSnap = slider.style.scrollSnapType;
+      const prevBehavior = slider.style.scrollBehavior;
+
+      slider.style.scrollSnapType = 'none';
+      slider.style.scrollBehavior = 'auto';
+      slider.scrollLeft = currentTrackIndex * slideWidth();
+
+      requestAnimationFrame(() => {
+        slider.style.scrollBehavior = prevBehavior;
+        slider.style.scrollSnapType = prevSnap;
+      });
+    }
+
+    function syncFromTrackIndex() {
+      if (!realSlidesCount) return;
+      currentRealIndex = normalizeRealIndex(currentTrackIndex - clonesEachSide);
+      updateDots(currentRealIndex);
+    }
+
+    function goToTrack(trackIndex, behavior = 'smooth') {
+      if (!realSlidesCount) return;
+      currentTrackIndex = trackIndex;
+      slider.scrollTo({ left: currentTrackIndex * slideWidth(), behavior });
+      syncFromTrackIndex();
+
+      if (behavior === 'smooth') {
+        setTimeout(() => {
+          jumpTrackIndexIfNeeded();
+          syncFromTrackIndex();
+        }, 460);
+      } else {
+        jumpTrackIndexIfNeeded();
+        syncFromTrackIndex();
+      }
+    }
+
+    function goToReal(realIndex, behavior = 'smooth') {
+      if (!realSlidesCount) return;
+      const targetReal = normalizeRealIndex(realIndex);
+      const targetTrack = clonesEachSide + targetReal;
+      goToTrack(targetTrack, behavior);
+    }
+
+    function stopAutoSlide() {
+      if (autoSlideTimer) {
+        clearInterval(autoSlideTimer);
+        autoSlideTimer = null;
+      }
+    }
+
+    function startAutoSlide() {
+      stopAutoSlide();
+      if (realSlidesCount <= 1) return;
+      autoSlideTimer = setInterval(() => {
+        goToTrack(currentTrackIndex + 1, 'smooth');
+      }, 4200);
+    }
+
+    function pauseAndResumeAutoSlide() {
+      stopAutoSlide();
+      if (autoResumeTimer) clearTimeout(autoResumeTimer);
+      autoResumeTimer = setTimeout(() => {
+        startAutoSlide();
+      }, 5000);
+    }
+
+    prevBtn.addEventListener('click', () => {
+      goToTrack(currentTrackIndex - 1, 'smooth');
+      pauseAndResumeAutoSlide();
+    });
+
+    nextBtn.addEventListener('click', () => {
+      goToTrack(currentTrackIndex + 1, 'smooth');
+      pauseAndResumeAutoSlide();
+    });
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        goToReal(Number(dot.dataset.index), 'smooth');
+        pauseAndResumeAutoSlide();
+      });
+    });
+
+    slider.addEventListener('scroll', () => {
+      const sw = slideWidth();
+      if (!sw) return;
+      const approx = Math.round(slider.scrollLeft / sw);
+      if (approx !== currentTrackIndex) {
+        currentTrackIndex = approx;
+        syncFromTrackIndex();
+      }
+    });
+
+    slider.addEventListener('pointerdown', pauseAndResumeAutoSlide);
+    slider.addEventListener('touchstart', pauseAndResumeAutoSlide, { passive: true });
+
+    window.addEventListener('load', () => {
+      if (!realSlidesCount) return;
+      goToTrack(clonesEachSide, 'auto');
+      setTimeout(() => startAutoSlide(), 1200);
+    });
+  </script>
+</body>
+</html>
